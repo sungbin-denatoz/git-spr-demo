@@ -8,7 +8,10 @@ requireApproval: false
 defaultReviewers: []
 mergeMethod: rebase
 mergeQueue: false
-prTemplateType: stack
+prTemplateType: custom
+prTemplatePath: .github/PULL_REQUEST_TEMPLATE.md
+prTemplateInsertStart: "<!-- SPR_COMMIT_BODY_START -->"
+prTemplateInsertEnd: "<!-- SPR_COMMIT_BODY_END -->"
 forceFetchTags: false
 showPrTitlesInStack: false
 branchPushIndividually: false
